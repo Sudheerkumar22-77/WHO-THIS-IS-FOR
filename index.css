@@ -1,0 +1,175 @@
+body, html {
+    margin: 0;
+    padding: 0;
+}
+
+.details h4 {
+    font-family: "Poppins", sans-serif;
+}
+
+/* Main*/
+.main {
+    width: 100%;
+    background-color: rgb(1, 19, 34);
+    display: flex;
+    justify-content: center;
+}
+
+.details {
+    width: 100%;
+    max-width: 1200px;
+    padding: 60px 80px;
+    box-sizing: border-box;
+}
+
+.details h4 {
+    color: rgb(102, 89, 3);
+    margin: 0 0 10px;
+}
+
+.details h1 {
+    color: white;
+    font-size: 42px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+.details p {
+    color: silver;
+    font-size: 16px;
+    max-width: 900px;
+}
+
+/* Components */
+.components {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 40px 0;
+}
+
+/* Each item */
+.component {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 160px;
+}
+
+.component-one {
+    width: 80px;
+    height: 80px;
+    background-color: #0b3c5c;
+    border: 1px solid goldenrod;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.component-one:hover, .btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+:root {
+  --gold: rgb(143, 120, 65);
+}
+
+.component-one i {
+    font-size: 32px;
+    color: var(--gold);
+    stroke: currentColor;
+}
+
+.component-head {
+    font-size: 40px;
+    margin: 15px 0 8px;
+    color: white;
+    font-weight: 600;
+}
+
+.component-info {
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    color: silver;
+}
+
+/* button */
+.button{
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    height: 40px;
+    border-radius: 20px;
+    border: 2px solid rgb(90, 66, 5);
+    background-color: rgb(181, 155, 10);
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .details {
+        padding: 40px 40px;
+    }
+
+    .details h1 {
+        font-size: 34px;
+    }
+
+    .component {
+        width: 180px;
+    }
+}
+
+/* Mobile  */
+@media (max-width: 600px) {
+    .details {
+        padding: 30px 20px;
+    }
+
+    .details h1 {
+        font-size: 26px;
+    }
+
+    .details p {
+        font-size: 14px;
+    }
+
+    .component-one {
+        width: 70px;
+        height: 70px;
+        font-size: 18px;
+    }
+
+    .component-head {
+        font-size: 16px;
+    }
+
+    .component-info {
+        font-size: 12px;
+    }
+}
+
+/* Small Devices */
+@media (max-width: 380px) {
+    .component {
+        width: 140px;
+    }
+}
